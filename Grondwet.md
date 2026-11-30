@@ -1,3 +1,7 @@
+# Preambule
+
+Wij, het Nederlandse volk, vertegenwoordigd door de Staten-Generaal en de regering, overwegend dat er grond bestaat een voorstel in overweging te nemen tot verandering van de bepalingen in de Grondwet betreffende het koningschap, hebben, de Raad van State gehoord, het volgende voorstel vastgesteld:
+
 # Hoofdstuk 1. Algemene bepalingen
 
 ### Artikel 1.
@@ -91,39 +95,154 @@ De vrijheid van godsdienst  vrije openbare uitoefening van godsdienst, alsmede
 
 # Hoofdstuk 4. Regering
 
-# Hoofdstuk 5. Rechtspraak
+## § 1. President
 
-# Hoofdstuk 6. Decentralisatie
+### Artikel 24
+1. De president wordt voor een periode van vijf jaren gekozen door de verenigde vergadering van de Staten-Generaal met ten minste tweederden van het aantal uitgebrachte stemmen. Ingeval geen van de voorgedragen kandidaten in de eerste kiesronde wordt verkozen, vindt een tweede en, indien nodig, een derde verkiezingsronde plaats. Indien de derde verkiezingsronde nodig is, nemen daaraan de twee kandidaten deel die in de tweede ronde de meeste stemmen hebben verkregen. In deze ronde wordt de president gekozen met een meerderheid van het aantal uitgebrachte stemmen.
+2. Bij wet worden nadere regels gesteld over de verkiezing.
+3. Op de verkiezing van de president is artikel 56 (voorwaarden lidmaatschap Staten-Generaal) van overeenkomstige toepassing.
+4. Tenminste 30 dagen vóór afloop van de ambtstermijn van de president komt de verenigde vergadering bijeen om een nieuwe president te kiezen. Ingeval van overlijden of ontslag van de president komt de verenigde vergadering binnen 30 dagen bijeen om een nieuwe president te kiezen.
+
+### Artikel 25
+Op de wijze bij de wet voorgeschreven legt de president in Amsterdam, de hoofdstad van de Republiek, bij de aanvaarding van zijn ambt in het openbaar, ten overstaan van de president van de Hoge Raad, een eed, dan wei verklaring en belofte van zuivering af en zweert of belooft hij trouw aan de Grondwet en een getrouwe vervulling van zijn ambt.
+
+### Artikel 26
+1. Tenzij bij de wet anders is bepaald, bekleedt de president
+geen andere politieke functies dan het presidentschap.
+2. De verenigde vergadering van de Staten-Generaal kan de
+president ontslaan indien hij handelt in strijd met het eerste lid.
+Artikel 27, tweede lid, is niet van toepassing.
+
+### Artikel 27
+
+1. De verenigde vergadering van de Staten-Generaal kan de
+president ontslaan:
+a. in geval van een veroordeling wegens een ambtsmisdrijf
+als bedoeld in artikel 119,
+b. indien hij niet in staat is zijn functie naar behoren te
+vervullen, of
+c. indien hij ernstige schade aan het ambt toebrengt.
+3. Het ontslagbesluit wordt genomen met ten minste twee
+derden van het aantal uitgebrachte stemmen.
+4. De verenigde vergadering verleent de president eveneens
+ontslag indien hij daarom verzoekt.
+
+### Artikel 28
+In geval van een ontslagaanvrage van de regering wijst de
+president een formateur aan.
+
+### Artikel29
+1. Presidentiele besluiten worden door de president en een of
+meer ministers of staatssecretarissen ondertekend.
+2. Presidentiele besluiten als bedoeld in de artikelen 28, 81, 87
+en 91 worden, in afwijking van het eerste lid, door de president
+ondertekend.
+
+### Artikel30
+Bij ontstentenis van de president wordt zijn ambt
+waargenomen door de voorzitter van de Eerste Kamer.
+
+### Artikel31
+Geldelijke voorzieningen ten behoeve van de president
+worden bij wet geregeld. Artikel 63 is van overeenkomstige
+toepassing.
+
+## § 2. Regering
+
+### Artikel 42
+. De regering wordt gevormd door de ministers.
+2. De ministers zijn verantwoordelijk.
+
+### Artikel43
+De minister-president en de overige ministers worden door
+de president benoemd en, op eigen verzoek of op verzoek van
+een van de kamers van de Staten-Generaal, door de president
+ontslagen.
+
+### Artikel 45
+1. De minister-president is voorzitter van de regering.
+2. De regering beraadslaagt en besluit over het algemeen
+regeringsbeleid en bevordert de eenheid van dat beleid.
+
+### Artikel47
+Aile wetten en regeringsbesluiten worden door de minister-
+president en door een of meer ministers of staatssecretarissen
+ondertekend.
+
+### Artikel48
+Het presidentiele besluit waarbij de minister-president wordt
+benoemd, wordt mede door hem ondertekend. De presidentiele
+besluiten waarbij de overige ministers worden benoemd of
+ontslagen worden mede door de minister-president
+ondertekend.
+
+### Artikel 68a
+De president kan zich richten tot de Staten-Generaal. Artikel
+69, tweede en derde lid, zijn van overeenkomstige toepassing.
+
+# Hoofdstuk 5. Raad van State en zo
+
+### Artikel 74
+1. De leden van de Raad worden bij presidentieel besluit voor
+het leven benoemd.
+2. Op eigen verzoek en wegens het bereiken van een bij de wet te bepalen leeftijd worden zij ontslagen.
+3. In de gevallen bij de wet aangewezen kunnen zij door de Raad worden geschorst of ontslagen.
+4. De wet regelt overigens hun rechtspositie.
+
+# Hoofdstuk ... Wetgeving en bestuur
 
 ## § 1. 
 
-### Artikel
-1. De Republiek op het Europese continent omvat twaalf provincies: 
+### Artikel81
+Wetten worden door de regering en de Staten-Generaal
+vastgesteld en door de president uitgevaardigd.
 
- - Drenthe;
- - Flevoland;
- - Fryslân (Friesland);
- - Gelderland;
- - Groningen;
- - Limburg;
- - Noord-Brabant;
- - Noord-Holland;
- - Overijssel;
- - Utrecht;
- - Zeeland;
- - Zuid-Holland.
+### Artikel87
+1. De regering en de Staten-Generaal geven elkaar kennis van
+hun besluit over enig voorstel van wet.
+2. Een voorstel wordt wet, zodra het door de Staten-Generaal
+is aanvaard, door de regering is bekrachtigd en door de
+president is uitgevaardigd.
+3. Ingeval de president besluit een voorstel niet uit te
+vaardigen, zendt hij het besluit, vergezeld van zijn motieven,
+naar de voorzitter van de Tweede Kamer voor een hernieuwde
+behandeling.
+4. De uitkomst van de hernieuwde behandeling en
+bekrachtiging geldt in voorkomend geval als uitvaardiging.
 
-Hun grenzen en hun onderverdeling in gemeentes worden bij de wet bepaald.
+## § 2. 
 
-2. De Republiek in de Caraïbische Zee omvat één provincie, de Antillen, zij omvat de gemeentes:
+### Artikel91
+1. De Republiek wordt niet aan verdragen gebonden en deze
+worden niet opgezegd zonder voorafgaande goedkeuring van de
+Staten-Generaal en de president. De wet bepaalt de gevallen
+waarin geen goedkeuring van de Staten-Generaal is vereist.
+2. De wet bepaalt de wijze waarop goedkeuring wordt
+verleend en kan voorzien in stilzwijgende goedkeuring door de
+Staten-Generaal.
+3. Een verdrag dat niet door de president wordt goedgekeurd,
+wordt wederom ter goedkeuring voorgelegd aan de Staten-
+Generaal. Stilzwijgende goedkeuring is niet mogelijk. De
+uitkomst van de hernieuwde behandeling, of in voorkomend
+geval de behandeling door de Staten-Generaal, geldt als
+goedkeuring.
+4. Indien een verdrag bepalingen bevat welke afwijken van de
+Grondwet dan wei tot zodanig afwijken noodzaken, of in het
+geval de procedure uit het derde lid van toepassing is, kunnen
+de kamers de goedkeuring aileen verlenen met twee derden van
+het aantal uitgebrachte stemmen.
 
- - Aruba;
- - Bonaire;
- - Curaçao;
- - Saba;
- - Sint Eustatius;
- - Sint Maarten.
 
-Vanwege hun historie en geografische ligging kan de provincie de Antillen en de gemeentes die zij omvat bij de wet andere rechten en plichten toekomen dan de provincies en gemeentes op het Europese continent.
 
-### Artikel
+# Hoofdstuk Herziening grondwet
+
+### Artikel139
+1. Voorstellen tot verandering van de Grondwet als bedoeld in
+artikel 137, en veranderingen in de Grondwet als bedoeld in
+artikel 138, worden, in afwijking van artikel 87, niet door de
+president, maar door de regering uitgevaardigd.
+2. De veranderingen in de Grondwet, door de Staten-Generaal
+aangenomen en door de regering uitgevaardigd, treden terstond
+in werking nadat zij zijn bekendgemaakt.
+
+### Artikel 

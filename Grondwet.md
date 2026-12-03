@@ -81,28 +81,29 @@ De Staten-Generaal vertegenwoordigen het gehele Nederlandse volk.
 
 ### Artikel 51
 1. De Staten-Generaal bestaan uit de Tweede Kamer en de Eerste Kamer. 
-2. De Tweede Kamer bestaat uit *honderdvijftig* leden. 
-3. De Eerste Kamer bestaat uit *vijfenzeventig* leden. 
+2. De Tweede Kamer bestaat uit honderddrieënnegentig leden. 
+3. De Eerste Kamer bestaat uit zevenennegentig leden. 
 4. Bij een verenigde vergadering worden de kamers als één beschouwd. 
 
 ### Artikel 52 
-1. De zittingsduur van beide kamers is vier jaren. 
-2. *Indien voor de provinciale staten bij de wet een andere zittingsduur dan vier jaren wordt vastgesteld, wordt daarbij de zittingsduur van de Eerste Kamer in overeenkomstige zin gewijzigd.*
+1. De zittingsduur van de Tweede Kamer is vier jaren. 
+2. De leden van de Eerste Kamer hebben zitting gedurende zes jaren. Een derde treedt om de twee jaren af, volgens een daarvan te maken rooster.
+3. De leden van beide kamers zijn herverkiesbaar, tenzij zij daarmee meer dan vijftien jaren lid van de Staten-Generaal zouden zijn.
 
 ### Artikel 53 
 1. De leden van beide kamers worden gekozen op de grondslag van evenredige vertegenwoordiging binnen door de wet te stellen grenzen. 
-2. De verkiezingen worden gehouden bij geheime stemming. 
+2. De verkiezingen worden gehouden bij geheime stemming. Iedere kiezer heeft het recht persoonlijk op het stembureau zijn stem uit te brengen.
 
 ### Artikel 54 
-1. De leden van de Tweede Kamer worden rechtstreeks gekozen door de Nederlanders die de leeftijd van achttien jaar hebben bereikt, behoudens bij de wet te bepalen uitzonderingen ten aanzien van Nederlanders die geen ingezetenen zijn. 
-2. *Van het kiesrecht is uitgesloten hij die wegens het begaan van een daartoe bij de wet aangewezen delict bij onherroepelijke rechterlijke uitspraak is veroordeeld tot een vrijheidsstraf van ten minste een jaar en hierbij tevens is ontzet van het kiesrecht.*
+1. De leden van de Tweede Kamer worden rechtstreeks gekozen door de Nederlanders die de leeftijd van zestien jaar hebben bereikt, behoudens bij de wet te bepalen uitzonderingen ten aanzien van Nederlanders die geen ingezetenen zijn. 
+2. Niemand zal strafrechtelijk van het kiesrecht worden uitgesloten.
 
 ### Artikel 55 
 1. De leden van de Eerste Kamer worden gekozen door de leden van provinciale staten en de leden van de kies­colleges, bedoeld in het tweede lid en artikel 132a, derde lid. De verkiezing wordt, behoudens in geval van ontbinding der kamer, gehouden binnen drie maanden na de verkiezing van de leden van provinciale staten.
 2. Ten behoeve van Nederlanders die geen ingezetenen zijn en die voldoen aan de vereisten die gelden voor de verkiezing van de Tweede Kamer der Staten-Generaal, worden verkiezingen gehouden voor een kies­college voor de Eerste Kamer. De leden van dit kiescollege worden rechtstreeks gekozen door deze Nederlanders. Voor het lidmaatschap gelden dezelfde vereisten. Artikel 129, tweede tot en met zesde lid, is van overeenkomstige toepassing. 
 
 ### Artikel 56 
-Om lid van de Staten-Generaal te kunnen zijn is vereist dat men Nederlander is, de leeftijd van achttien jaar heeft bereikt en niet is uitgesloten van het kiesrecht. 
+Om lid van de Staten-Generaal te kunnen zijn is vereist dat men Nederlander is, de leeftijd van zestien jaar heeft bereikt en niet is uitgesloten van het kiesrecht wegens het begaan van een daartoe bij de wet aangewezen delict bij onherroepelijke rechterlijke uitspraak is veroordeeld tot een vrijheidsstraf van ten minste een jaar en hierbij tevens is ontzet van het kiesrecht. 
 
 ### Artikel 57
 1. Niemand kan lid van beide kamers zijn. 
@@ -117,7 +118,7 @@ De wet regelt de tijdelijke vervanging van een lid van de Staten-Generaal wegens
 Elke kamer onderzoekt de geloofsbrieven van haar nieuwbenoemde leden en beslist met inachtneming van bij de wet te stellen regels de geschillen welke met betrekking tot de geloofsbrieven of de verkiezing zelf rijzen. 
 
 ### Artikel 59 
-*Alles, wat verder het kiesrecht en de verkiezingen betreft, wordt bij de wet geregeld.*
+Alles, wat verder het kiesrecht en de verkiezingen betreft, wordt bij de wet geregeld.
 
 ### Artikel 60 
 Op de wijze bij de wet voorgeschreven leggen de leden van de kamers bij de aanvaarding van hun ambt in de vergadering een eed, dan wel verklaring en belofte, van zuivering af en zweren of beloven zij trouw aan de Grondwet en een getrouwe vervulling van hun ambt. 

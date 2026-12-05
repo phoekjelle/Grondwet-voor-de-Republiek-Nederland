@@ -25,9 +25,9 @@ Wij, het Nederlandse volk, vertegenwoordigd door de Staten-Generaal en de regeri
 ### Artikel 4.
 Ieders recht op leven wordt bij de wet beschermd, *met inachtneming van*:
     
-    - a. het recht op de noodzakelijk verdediging van wie dan ook tegen onrechtmatig geweld;
-    - b. *het verbod op disproportioneel staatsgeweld*;
-    - c. het recht gevrijwaard te zijn van de doodstraf.
+- a. het recht op de noodzakelijk verdediging van wie dan ook tegen onrechtmatig geweld;
+- b. *het verbod op disproportioneel staatsgeweld*;
+- c. het recht gevrijwaard te zijn van de doodstraf.
 
 ### Artikel 5.
 Iedereen heeft recht op vrijheid en onschendbaarheid van de persoon. Dit recht omvat het recht:

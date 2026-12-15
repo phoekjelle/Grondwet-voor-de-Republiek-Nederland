@@ -23,7 +23,7 @@
 ## § 3. Senaat
 
 ### Artikel
-1. 
+1. Elk tweede jaar wordt één derde van de Senatoren door de leden van de Provincie- en Eilandraden verkozen, 
 
 
 

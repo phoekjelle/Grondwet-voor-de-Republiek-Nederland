@@ -14,12 +14,16 @@
 2. De leden van het Parlement vertegenwoordigen het gehele Nederlandse volk.
 3. Bij een verenigde vergadering worden de kamers als één beschouwd.
 
-## § 2.
+## § 2. Kamer van Afgevaardigden
 
 ### Artikel
 1. Afgevaardigden worden minstens eens per vier jaar rechtstreeks door de Nederlanders die de leeftijd van zestien jaar hebben bereikt verkozen op grondslag van evenredige vertegenwoordiging.
 2. Bij de wet kunnen uitzonderingen op het kiesrecht worden gesteld ten aanzien van de Nederlanders die geen ingezetenen zijn.
-3. 
+
+## § 3. Senaat
+
+### Artikel
+1. 
 
 
 

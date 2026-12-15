@@ -17,14 +17,17 @@
 ## § 2. Kamer van Afgevaardigden
 
 ### Artikel
-1. Afgevaardigden worden minstens eens per vier jaar rechtstreeks door de Nederlanders die de leeftijd van zestien jaar hebben bereikt verkozen op grondslag van evenredige vertegenwoordiging.
-2. Bij de wet kunnen uitzonderingen op het kiesrecht worden gesteld ten aanzien van de Nederlanders die geen ingezetenen zijn.
+1. De Kamer van Afgevaardigden telt tweehonderd leden.
+2. Zij worden minstens eens per vier jaar rechtstreeks door de Nederlanders die de leeftijd van zestien jaar hebben bereikt verkozen op grondslag van evenredige vertegenwoordiging, behoudens bij de wet te bepalen uitzonderingen ten aanzien van de Nederlanders die geen ingezetenen zijn.
 
 ## § 3. Senaat
 
 ### Artikel
-1. Elk tweede jaar wordt één derde van de Senatoren door de leden van de Provincie- en Eilandraden verkozen, 
+1. De Senaat telt honderd leden.
+2. Senatoren hebben zitting gedurende zes jaar. Eenderde wordt om de twee jaar verkozen door de leden van de Provincie- en Eilandraden, volgens een daarvan te maken rooster.
 
+
+ 
 
 
 3. Het volk verkiest Senatoren krachtens een stelsel van de enkelvoudig overdraagbare stem. De legislatuur duurt twee maanden. De verkiezing vindt praats op de eerste maandag van de maand, tenzij bij wet anders bepaald.

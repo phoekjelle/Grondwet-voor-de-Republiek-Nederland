@@ -14,6 +14,13 @@
 2. De leden van het Parlement vertegenwoordigen het gehele Nederlandse volk.
 3. Bij een verenigde vergadering worden de kamers als één beschouwd.
 
+### Artikel
+Iedere Nederlander die de leeftijd van zestien jaar heeft bereikt heeft het recht om tot eender kamers te worden verkozen, behoudens ...
+
+### Artikel
+1. Niemand mag tegelijk lid zijn van beide kamers.
+2. Niemand mag lid zijn van een kamer en tevens zijn: president, ministe, lid van de rechterlijke macht, lid van de Raad van Advies, lid van de Algemene Rekenkamer, nationaal ombutsman of vice-ombutsman.
+
 ## § 2. Kamer van Afgevaardigden
 
 ### Artikel
@@ -24,8 +31,9 @@
 
 ### Artikel
 1. De Senaat telt honderd leden.
-2. Senatoren hebben zitting gedurende zes jaar. Eenderde wordt om de twee jaar verkozen door de leden van de Provincie- en Eilandraden, volgens een daarvan te maken rooster.
-
+2. Zij hebben zitting gedurende zes jaar. Eenderde wordt om de twee jaar verkozen door de leden van de Provincie- en Eilandraden, volgens een daarvan te maken rooster.
+3. De verdeling van Senatoren over de provincies en Caraïbische openbare lichamen staat in verhouding tot hun respectievelijke bevolkingsaantallen, maar ieder verkiest minstens één Senator.
+4. 
 
  
 

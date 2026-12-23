@@ -5,19 +5,8 @@
 3. Haar handelen moet het algemeen belang dienen en moet proportioneel zijn.
 4. Zij waarborgt en respecteert de grondrechten en het internationaal volkerenrecht.
 # Hoofdstuk 2. Grondrechten
-# Hoofdstuk 3. Staten-Generaal
-## § 1. Inrichting en lidmaatschap
-### Artikel
-1. De Staten-Generaal vertegenwoordigen het gehele Nederlandse volk.
-2. Zij bestaan uit de Tweede Kamer en de Eerste Kamer.
-3. Bij een verenigde vergadering worden beide kamers als één beschouwd.
-## § 2. Tweede Kamer
-### Artikel
-1. De Tweede Kamer bestaat uit tweehonderd leden, die elk vierde jaar rechtstreeks op grond van evenredige vertegenwoordiging worden verkozen.
-# Hoofdstuk 4. President
-## § 1. Beëdiging en ontslag
-## § 2. Functie
-## § 3. Presidentieel besluit
+# Hoofdstuk 3. President
+# Hoofdstuk 4. Staten-Generaal
 # Hoofdstuk 5. Regering
 ## § 1. Ministers
 ## § 2. Regerings- en ministeriële besluiten
@@ -35,5 +24,4 @@ Raad van Advies ---
 Rekenkamer
 Ombutsman
 
-IX. Decentralisatie
-X. Herziening van de Grondwet
+

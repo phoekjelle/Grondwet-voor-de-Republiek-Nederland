@@ -7,6 +7,7 @@
 # Hoofdstuk 2. Grondrechten
 # Hoofdstuk 3. President
 ## § 1. Verkiezing
+### Artikel
 De president wordt voor een periode van vijf jaren gekozen door de Staten-Generaal met tenminste twee derden van het aantal uitgebrachte stemmen.Ingeval geen van de voorgedragen kandidaten in de eerstekiesronde wordt verkozen, vindt een tweede en, indien nodig,een derde verkiezingsronde plaats. Indien de derdeverkiezingsronde nodig is, nemen daaraan de twee kandidatendeel die in de tweede ronde de meeste stemmen hebbenverkregen. In deze ronde wordt de president gekozen met een meerderheid van het aantal uitgebrachte stemmen.
 2. Bij wet worden nadere regels gesteld over de verkiezing.
 3. Op de verkiezing van de president is artikel 56 vanovereenkomstige toepassing.
